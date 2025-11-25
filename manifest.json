@@ -1,0 +1,16 @@
+{
+  "manifest_version": 3,
+  "name": "Screen Time & Activity Tracker",
+  "version": "1.0.0",
+  "description": "Track screen time per tab/domain with day-wise analytics stored locally.",
+  "permissions": ["tabs", "storage", "idle", "alarms"],
+  "host_permissions": ["<all_urls>"],
+  "background": {
+    "service_worker": "background.js",
+    "type": "module"
+  },
+  "action": {
+    "default_popup": "index.html",
+    "default_title": "Screen Time Analytics"
+  }
+}
